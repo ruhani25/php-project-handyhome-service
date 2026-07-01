@@ -1,0 +1,13 @@
+# Ignore user uploaded files
+uploads/profile/*
+!uploads/profile/empty.txt
+uploads/services/*
+!uploads/services/empty.txt
+uploads/documents/*
+!uploads/documents/empty.txt
+
+# Ignore IDE folders
+.vscode/
+.idea/
+
+.env
